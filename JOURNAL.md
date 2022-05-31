@@ -15,7 +15,7 @@ CREATE TABLE `journal` (
   `tag` json NOT NULL,
   `detail` json NOT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=400536052047020140 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci COMMENT='新目录类数据。消息，收藏，反馈，日志，文件，设置';
+) ENGINE=InnoDB AUTO_INCREMENT=0 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 ```
 
 ## 接口
