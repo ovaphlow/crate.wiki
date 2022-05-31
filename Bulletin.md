@@ -1,5 +1,7 @@
 # BULLETIN
 
+## 公告、通知类数据
+
 ## Structure
 
 ```sql
