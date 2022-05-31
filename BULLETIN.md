@@ -41,6 +41,8 @@ where id = ?
 
 ### 按tag检索数据
 
+#### URL
+
 ```
 GET /crate-api/bulletin?option=filterBy-tag&tag=${tag}
 ```
@@ -55,6 +57,20 @@ order by publish_time desc
 limit ${data.skip}, ${data.take}
 ```
 
-// 按tag、detail检索数据
+### 按tag、detail检索数据
+
+#### URL
+```
 GET /crate-api/bulletin?option=filterBy-tag-detail&tag=${tag}&detail=${detal}
+```
+
+#### SQL
+
+```sql
+select cast(id as char) id, title, publish_time, expire_at, tag, detail
+from bulletin
+where json_contains(tag, ?)
+    and json_contains(detail, ?)
+order by publish_time desc
+limit ${data.skip}, ${data.take}
 ```
