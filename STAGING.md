@@ -18,7 +18,7 @@ CREATE TABLE `staging` (
   KEY `idx_ref_id` (`ref_id`),
   KEY `idx_publish_time` (`publish_time`),
   KEY `idx_name` (`name`) /*!80000 INVISIBLE */
-) ENGINE=InnoDB AUTO_INCREMENT=15 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci COMMENT='临时数据，验证码等';
+) ENGINE=InnoDB AUTO_INCREMENT=15 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 ```
 
 ## 接口
