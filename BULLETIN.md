@@ -21,10 +21,38 @@ CREATE TABLE `bulletin` (
 ) ENGINE=InnoDB AUTO_INCREMENT=0 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 ```
 
-## GET
+## 接口
 
-按tag检索数据
+### 查询指定id的数据
 
 ```
-/crate-api/koa-ts/bulletin?option=filterBy-tag&tag=${tag}
+GET /crate-api/bulletin/:uuid/:id
+```
+
+#### SQL
+
+```sql
+select cast(id as char) id, title, publish_time, expire_at, tag, detail
+from bulletin
+where id = ?
+```
+
+### 按tag检索数据
+
+```
+GET /crate-api/bulletin?option=filterBy-tag&tag=${tag}
+```
+
+#### SQL
+
+```sql
+select cast(id as char) id, title, publish_time, expire_at, tag, detail
+from bulletin
+where json_contains(tag, ?)
+order by publish_time desc
+limit ${data.skip}, ${data.take}
+```
+
+// 按tag、detail检索数据
+GET /crate-api/bulletin?option=filterBy-tag-detail&tag=${tag}&detail=${detal}
 ```
