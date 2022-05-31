@@ -18,7 +18,7 @@ CREATE TABLE `bulletin` (
   `detail` json NOT NULL,
   PRIMARY KEY (`id`),
   KEY `bulletin_title_IDX` (`title`) USING BTREE
-) ENGINE=InnoDB AUTO_INCREMENT=0 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci COMMENT='公告/annoucement, banner, 系统推送/notification 等';
+) ENGINE=InnoDB AUTO_INCREMENT=0 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 ```
 
 ## GET
