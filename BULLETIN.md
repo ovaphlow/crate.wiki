@@ -25,6 +25,8 @@ CREATE TABLE `bulletin` (
 
 ### 查询指定id的数据
 
+#### URL
+
 ```
 GET /crate-api/bulletin/:uuid/:id
 ```
